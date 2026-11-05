@@ -2,7 +2,7 @@
 # Script Name: Comparative_Analysis_of_Distribution_Transcript_Abundance.R
 # Description: This R script filters and categorizes expressed genes from 3' poly(A) RNA-seq data into expression groups (Low, High in both, CL enriched, and EVac enriched) based on mean abundance and fold-change thresholds between cell lysate (CL) and extracellular vacuole-derived bodies (EVacs). It then summarizes the average cumulative RPM per category and exports the results as summary tables and publication-ready stacked bar plots. 
 # Author: Megha H Sampangi-Ramaiah
-# Collaborators: Dr. Roger Innes
+# Collaborators: Roger Innes and M. Lucía Borniego
 # Date Created: 2026-06-10
 # Last Modified: 2026-11-5
 # Version: 1.0
