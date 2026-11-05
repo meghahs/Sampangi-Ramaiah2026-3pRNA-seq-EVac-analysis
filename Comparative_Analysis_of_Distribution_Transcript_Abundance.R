@@ -22,7 +22,6 @@ library(tidyr)
 library(ggplot2)
 setwd("./")
 
-#Create Scientific Label on Y axis#
 sci_label <- function(x) {
   sapply(x, function(v) {
     if (is.na(v) || v == 0) return("0")
@@ -32,7 +31,6 @@ sci_label <- function(x) {
   }) |> parse(text = _)
 }
 
-#Color Scheme#
 Randomness <- c(
   "#d5968c",
   "#45939c",
