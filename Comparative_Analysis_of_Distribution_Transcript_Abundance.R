@@ -41,7 +41,7 @@ Randomness <- c(
 
 #Input(Output from the FeatureCounts)
 
-input_file <- list.files(pattern = "^feature_counts_RPM*\\.csv$", full.names = TRUE)[1]
+input_file <- list.files(pattern = "feature_counts_RPM.csv", full.names = TRUE)[1]
 rpm <- read.csv(
   input_file,
   header = TRUE,
